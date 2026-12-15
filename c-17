@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int reverseNum(int n, int rev) {
+    if (n == 0) return rev;
+    return reverseNum(n / 10, rev * 10 + (n % 10));
+}
+
+int main() {
+    int n;
+    printf("Enter number: ");
+    scanf("%d", &n);
+    if (n == reverseNum(n, 0)) printf("Palindrome\n");
+    else printf("Not Palindrome\n");
+    return 0;
+}
