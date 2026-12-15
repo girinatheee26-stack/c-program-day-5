@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+void calculateSumAvg(int arr[], int n) {
+    int sum = 0;
+    for (int i = 0; i < n; i++) sum += arr[i];
+    printf("Sum = %d, Average = %.2f\n", sum, (float)sum / n);
+}
+
+int main() {
+    int n, arr[100];
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter elements: ");
+    for (int i = 0; i < n; i++) scanf("%d", &arr[i]);
+    calculateSumAvg(arr, n);
+    return 0;
+}
